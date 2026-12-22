@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#eaf4ff" />
+  <title>MYFUTURE | Kenali Diri, Terokai Kerjaya</title>
+  <meta name="description" content="MYFUTURE membantu pelajar mengenali minat, bakat dan potensi serta meneroka pilihan pendidikan dan kerjaya." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#utama" aria-label="MYFUTURE halaman utama">
+      <span class="brand-cap">🎓</span>
+      <span><strong>MYFUTURE</strong><small>Kenali Diri · Terokai Kerjaya · Cipta Masa Depan</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#tentang">Tentang</a><a href="#minat">Minat & Bakat</a><a href="#kerjaya">Kerjaya</a>
+      <a href="#pendidikan">Pendidikan</a><a href="#kaunseling">E-Kaunseling</a>
+    </nav>
+    <a class="nav-cta" href="#minat">Terokai Diri <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section" id="utama">
+      <div class="hero-copy">
+        <span class="eyebrow">🌟 Kenali potensi diri anda</span>
+        <h1>Selamat Datang ke <span>MYFUTURE!</span></h1>
+        <p class="lead">Kenali potensi diri, terokai pilihan kerjaya dan rancang masa depan anda bersama MYFUTURE.</p>
+        <div class="hero-actions"><a class="button primary" href="#minat">Mula Sekarang <span>→</span></a><a class="button soft" href="#tentang">Kenali MYFUTURE</a></div>
+        <div class="hero-note"><span class="spark">✦</span> Masa depan bermula dengan mengenali diri sendiri.</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi pelajar merancang masa depan">
+        <div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+        <div class="floating f1">💡</div><div class="floating f2">✈️</div><div class="floating f3">📚</div>
+        <div class="student student-boy"><div class="hair"></div><div class="face"><span>◡</span></div><div class="body boy-body"><i></i></div><div class="bag"></div></div>
+        <div class="student student-girl"><div class="hijab"></div><div class="face"><span>◡</span></div><div class="body girl-body"></div></div>
+        <div class="art-caption">“Your future starts today!”</div>
+      </div>
+    </section>
+
+    <section class="intro section" id="tentang">
+      <div class="section-heading"><span class="eyebrow">Mengenai platform</span><h2>Masa depan anda, <em>pilihan anda.</em></h2><p>MYFUTURE ialah platform pendidikan dan kesedaran kerjaya yang membantu pelajar meneroka diri serta mendapatkan maklumat awal untuk membuat keputusan masa depan.</p></div>
+      <div class="feature-grid">
+        <article class="feature"><div class="feature-icon pink">🧭</div><h3>Kenali Diri</h3><p>Kenal pasti minat, kekuatan, nilai dan perkara yang anda suka lakukan.</p></article>
+        <article class="feature"><div class="feature-icon blue">🚀</div><h3>Terokai Kerjaya</h3><p>Ketahui bidang pekerjaan dan kemahiran yang berkaitan dengan minat anda.</p></article>
+        <article class="feature"><div class="feature-icon yellow">🎓</div><h3>Rancang Pendidikan</h3><p>Teroka pilihan pendidikan dan laluan pengajian untuk mencapai cita-cita.</p></article>
+      </div>
+    </section>
+
+    <section class="discovery section" id="minat">
+      <div class="section-heading"><span class="eyebrow">Aktiviti interaktif</span><h2>Kenali Minat dan <em>Bakat Anda</em></h2><p>Pilih aktiviti yang paling anda gemari. Aktiviti ringkas ini membantu anda memulakan penerokaan diri.</p></div>
+      <div class="quiz-panel">
+        <div class="quiz-top"><span class="quiz-label">Mini eksplorasi minat</span><span id="stepCount">Soalan 1 daripada 5</span></div>
+        <div class="progress"><span id="progressBar"></span></div>
+        <h3 id="question">Apakah aktiviti yang paling menarik bagi anda?</h3>
+        <div class="choices" id="choices">
+          <button class="choice" data-value="people">Membantu dan berinteraksi dengan orang lain</button>
+          <button class="choice" data-value="ideas">Mencipta idea, menulis atau menghasilkan sesuatu</button>
+          <button class="choice" data-value="things">Mengendalikan alatan, mesin atau aktiviti praktikal</button>
+          <button class="choice" data-value="data">Menganalisis maklumat dan menyelesaikan masalah</button>
+        </div>
+        <div class="quiz-controls"><button class="text-button" id="restartQuiz">Mula semula</button><button class="button primary" id="nextQuestion" disabled>Seterusnya →</button></div>
+        <div id="quizResult" class="quiz-result" aria-live="polite" hidden></div>
+        <p class="disclaimer">Nota: Aktiviti ini ialah penerokaan kendiri ringkas, bukan ujian psikometrik atau penilaian profesional.</p>
+      </div>
+    </section>
+
+    <section class="career section" id="kerjaya">
+      <div class="section-heading"><span class="eyebrow">Lihat peluang anda</span><h2>Dunia Kerjaya di <em>Hujung Jari</em></h2><p>Setiap bidang mempunyai peranan dan kemahiran tersendiri. Terokai beberapa contoh bidang kerjaya.</p></div>
+      <div class="career-grid">
+        <article class="career-card"><div class="career-emoji">🩺</div><h3>Kesihatan</h3><p>Doktor, jururawat, ahli farmasi dan profesion kesihatan bersekutu.</p><span>Kemahiran: empati · komunikasi · sains</span></article>
+        <article class="career-card"><div class="career-emoji">💻</div><h3>Teknologi</h3><p>Pembangun perisian, penganalisis data dan pakar keselamatan siber.</p><span>Kemahiran: logik · kreativiti · penyelesaian masalah</span></article>
+        <article class="career-card"><div class="career-emoji">👩‍🏫</div><h3>Pendidikan</h3><p>Guru, pensyarah, jurulatih dan pegawai pembangunan pendidikan.</p><span>Kemahiran: komunikasi · kesabaran · kepimpinan</span></article>
+        <article class="career-card"><div class="career-emoji">🏗️</div><h3>Kejuruteraan</h3><p>Jurutera awam, mekanikal, elektrik dan bidang teknikal.</p><span>Kemahiran: matematik · reka bentuk · analisis</span></article>
+        <article class="career-card"><div class="career-emoji">🎨</div><h3>Kreatif & Media</h3><p>Pereka grafik, pencipta kandungan, penulis dan penerbit media.</p><span>Kemahiran: imaginasi · komunikasi · reka cipta</span></article>
+        <article class="career-card"><div class="career-emoji">🌱</div><h3>Alam Sekitar</h3><p>Pegawai alam sekitar, ahli sains dan pengurusan kelestarian.</p><span>Kemahiran: pemerhatian · penyelidikan · kesedaran alam</span></article>
+      </div>
+    </section>
+
+    <section class="education section" id="pendidikan">
+      <div class="education-copy"><span class="eyebrow">Rancang langkah seterusnya</span><h2>Rancang Laluan <em>Pendidikan Anda</em></h2><p>Kenali pilihan pendidikan dan laluan pengajian selepas SPM atau kelayakan setara. Semak syarat kemasukan dan maklumat terkini melalui saluran rasmi institusi.</p><a class="button primary" href="https://upu.mohe.gov.my/" target="_blank" rel="noopener">Semak UPUOnline ↗</a></div>
+      <div class="pathway">
+        <div class="path-step"><b>01</b><div><strong>Kenali minat dan kekuatan</strong><small>Fahami perkara yang anda suka dan kuasai.</small></div></div>
+        <div class="path-step"><b>02</b><div><strong>Teroka pilihan pengajian</strong><small>Bandingkan program, institusi dan syarat.</small></div></div>
+        <div class="path-step"><b>03</b><div><strong>Buat perancangan</strong><small>Tetapkan matlamat dan langkah yang realistik.</small></div></div>
+      </div>
+    </section>
+
+    <section class="counselling section" id="kaunseling">
+      <div class="counselling-illustration"><div class="chat-bubble">💬</div><div class="counsellor">🧑‍💼</div><div class="student-icon">🧑🏻‍🎓</div><span class="heart">♡</span></div>
+      <div class="counselling-copy"><span class="eyebrow">Anda tidak keseorangan</span><h2>Kami Sedia <em>Membantu Anda!</em></h2><p>Dapatkan sokongan dan bimbingan kaunseling untuk membantu anda membuat keputusan pendidikan dan kerjaya dengan lebih yakin.</p>
+        <div class="service-list"><div>💻 <span><strong>Dalam talian</strong><small>Melalui platform digital yang dipersetujui.</small></span></div><div>🏢 <span><strong>Bersemuka</strong><small>Melalui perkhidmatan kaunseling di institusi.</small></span></div><div>📞 <span><strong>Telefon / audio</strong><small>Tertakluk kepada kemudahan dan persetujuan penyedia.</small></span></div></div>
+        <a class="button primary" href="#cara-akses">Ketahui Cara Mendapatkan Khidmat →</a>
+      </div>
+    </section>
+
+    <section class="access section" id="cara-akses">
+      <div class="section-heading"><span class="eyebrow">Langkah mendapatkan bantuan</span><h2>Bagaimana untuk mendapatkan <em>e-kaunseling?</em></h2><p>Hubungi unit kaunseling rasmi institusi anda untuk menyemak ketersediaan, kelayakan dan prosedur perkhidmatan.</p></div>
+      <div class="access-grid">
+        <div class="access-card"><b>1</b><h3>Hubungi unit kaunseling</h3><p>Gunakan laman web, e-mel atau nombor rasmi institusi.</p></div>
+        <div class="access-card"><b>2</b><h3>Semak kesesuaian perkhidmatan</h3><p>Maklumkan keperluan dan pilih mod yang sesuai bersama penyedia.</p></div>
+        <div class="access-card"><b>3</b><h3>Baca dan beri persetujuan</h3><p>Fahami penerangan, privasi, had kerahsiaan dan persetujuan termaklum.</p></div>
+        <div class="access-card"><b>4</b><h3>Ikuti sesi yang dipersetujui</h3><p>Gunakan ruang peribadi dan sambungan internet yang selamat.</p></div>
+      </div>
+      <div class="professional-note"><strong>Maklumat profesional:</strong> Sesi kaunseling sebenar hendaklah dikendalikan oleh kaunselor berdaftar yang mempunyai Perakuan Amalan yang sah. Sahkan identiti, kelayakan dan saluran perkhidmatan melalui institusi atau Lembaga Kaunselor Malaysia. MYFUTURE dalam tugasan ini ialah prototaip pendidikan dan bukan penyedia sesi kaunseling.
+      </div>
+    </section>
+
+    <section class="ethics section">
+      <div class="section-heading"><span class="eyebrow">Keselamatan anda penting</span><h2>Privasi, Etika & <em>Kerahsiaan</em></h2></div>
+      <div class="ethics-grid">
+        <article><span>🔒</span><h3>Kerahsiaan</h3><p>Maklumat klien perlu dilindungi. Had kerahsiaan hendaklah diterangkan, termasuk keadaan tertentu yang melibatkan keselamatan atau kewajipan undang-undang.</p></article>
+        <article><span>🤝</span><h3>Persetujuan termaklum</h3><p>Klien perlu diberi penerangan tentang proses, kaedah, risiko, manfaat, rekod dan hak mereka sebelum bersetuju.</p></article>
+        <article><span>🛡️</span><h3>Keselamatan digital</h3><p>Gunakan peranti dan rangkaian yang selamat. Elakkan berkongsi maklumat sensitif melalui pautan atau akaun yang tidak disahkan.</p></article>
+      </div>
+    </section>
+
+    <section class="crisis section">
+      <div class="crisis-icon">🆘</div><div><span class="eyebrow">Bantuan segera</span><h2>Jika anda dalam keadaan <em>kecemasan</em></h2><p>MYFUTURE bukan saluran krisis dan tidak dipantau untuk respons kecemasan. Jika anda atau orang lain berada dalam bahaya segera, hubungi <strong>999</strong> atau pergi ke Jabatan Kecemasan hospital terdekat. Jika boleh, dapatkan bantuan orang yang dipercayai dan jangan bersendirian.</p><p>Untuk sokongan kesihatan mental bukan kecemasan, hubungi penyedia kesihatan atau perkhidmatan kaunseling rasmi yang berdekatan.</p></div>
+    </section>
+
+    <section class="closing section">
+      <span class="eyebrow">Mulakan langkah pertama anda</span><h2>Potensi anda bermula dengan <em>penerokaan diri.</em></h2><p>Kenali diri. Terokai pilihan. Rancang masa depan.</p><a class="button primary" href="#minat">Terokai Minat Saya →</a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#utama"><span class="brand-cap">🎓</span><span><strong>MYFUTURE</strong><small>Kenali Diri · Terokai Kerjaya · Cipta Masa Depan</small></span></a>
+    <p>Prototaip kempen pendidikan dan promosi kesedaran e-kaunseling.</p>
+    <div class="footer-links"><a href="#tentang">Tentang</a><a href="#kaunseling">E-Kaunseling</a><a href="#cara-akses">Cara Akses</a></div>
+    <small>© 2026 MYFUTURE · Kandungan prototaip untuk tugasan akademik.</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
