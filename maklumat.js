@@ -13,12 +13,12 @@ const MYFUTURE = {
   // gambar: gunakan gambar segi empat sama (contoh 600 x 600 piksel) untuk hasil terbaik.
   kaunselor: [
     {
-      nama: "[Nama Kaunselor Pelatih 1]",
+      nama: "Mil Syafiqah Binti D.H Mil Sharif",
       institusi: "[Nama Institusi Pengajian]",
       program: "[Nama Program Pengajian]",
       pengenalan: "[Pengenalan ringkas: minat, kekuatan atau harapan anda sebagai kaunselor pelatih.]",
       peranan: "[Peranan dalam projek MYFUTURE]",
-      gambar: ""
+      gambar: "images/ahli1.jpg"
     },
     {
       nama: "[Nama Kaunselor Pelatih 2]",
@@ -26,7 +26,7 @@ const MYFUTURE = {
       program: "[Nama Program Pengajian]",
       pengenalan: "[Pengenalan ringkas: minat, kekuatan atau harapan anda sebagai kaunselor pelatih.]",
       peranan: "[Peranan dalam projek MYFUTURE]",
-      gambar: ""
+      gambar: "images/ahli2.jpg"
     },
     {
       nama: "[Nama Kaunselor Pelatih 3]",
@@ -34,7 +34,7 @@ const MYFUTURE = {
       program: "[Nama Program Pengajian]",
       pengenalan: "[Pengenalan ringkas: minat, kekuatan atau harapan anda sebagai kaunselor pelatih.]",
       peranan: "[Peranan dalam projek MYFUTURE]",
-      gambar: ""
+      gambar: "images/ahli3.jpg"
     },
     {
       nama: "[Nama Kaunselor Pelatih 4]",
@@ -42,7 +42,7 @@ const MYFUTURE = {
       program: "[Nama Program Pengajian]",
       pengenalan: "[Pengenalan ringkas: minat, kekuatan atau harapan anda sebagai kaunselor pelatih.]",
       peranan: "[Peranan dalam projek MYFUTURE]",
-      gambar: ""
+      gambar: "images/ahli4.jpg"
     },
     {
       nama: "[Nama Kaunselor Pelatih 5]",
