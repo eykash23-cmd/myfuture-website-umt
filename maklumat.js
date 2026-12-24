@@ -1,6 +1,6 @@
 /*
-  MAKLUMAT MYFUTURE — ubah fail ini sahaja untuk mengemas kini nama, gambar
-  dan maklumat hubungan.
+  MAKLUMAT MYFUTURE — ubah fail ini sahaja untuk mengemas kini gambar utama,
+  nama, gambar dan maklumat hubungan.
 
   Panduan ringkas:
   - Tukar teks di antara tanda petik "..." sahaja. Jangan padam tanda petik atau koma.
@@ -9,6 +9,13 @@
 */
 
 const MYFUTURE = {
+  // Gambar utama bahagian "Selamat Datang ke MYFUTURE".
+  // Gunakan gambar landskap (contoh 1200 x 900 piksel). Biarkan "" untuk guna ilustrasi asal.
+  hero: {
+    gambar: "images/hero-utama.png",
+    alt: "Dua orang pelajar merancang masa depan bersama MYFUTURE"
+  },
+
   // Lima orang kaunselor pelatih.
   // gambar: gunakan gambar segi empat sama (contoh 600 x 600 piksel) untuk hasil terbaik.
   kaunselor: [

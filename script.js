@@ -172,6 +172,20 @@ function renderTeam(members) {
   });
 }
 
+function renderHero(hero) {
+  const art = document.getElementById('heroArt');
+  const img = document.getElementById('heroImage');
+  if (!art || !img) return;
+  img.addEventListener('error', () => art.classList.remove('has-photo'), { once: true });
+  if (!hero || !hero.gambar) {
+    art.classList.remove('has-photo');
+    return;
+  }
+  img.src = hero.gambar;
+  img.alt = hero.alt || '';
+  art.classList.add('has-photo');
+}
+
 function renderContact(contact) {
   const grid = document.getElementById('contactGrid');
   const phoneDigits = (contact.telefon || '').replace(/[^\d+]/g, '');
@@ -193,6 +207,7 @@ function renderContact(contact) {
 }
 
 if (typeof MYFUTURE !== 'undefined') {
+  renderHero(MYFUTURE.hero);
   renderTeam(MYFUTURE.kaunselor);
   renderContact(MYFUTURE.hubungi);
 }
