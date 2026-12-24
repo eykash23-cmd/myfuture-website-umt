@@ -62,6 +62,6 @@ const MYFUTURE = {
     telefon: "60163018647",
     whatsapp: "60163018647",
     lokasi: "Universiti Malaysia Terengganu",
-    waktu: "Ahad-Khamis = 8.00 A.M - 5.00 P.M · Jumaat - Sabtu = Cuti"
+    waktu: "Ahad-Khamis: 8.00 pagi hingga 5.00 petang · Jumaat-Sabtu: Cuti"
   }
 };
