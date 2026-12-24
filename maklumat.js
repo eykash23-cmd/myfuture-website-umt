@@ -1,6 +1,6 @@
 /*
-  MAKLUMAT MYFUTURE — ubah fail ini sahaja untuk mengemas kini nama, gambar,
-  maklumat hubungan dan media sosial.
+  MAKLUMAT MYFUTURE — ubah fail ini sahaja untuk mengemas kini nama, gambar
+  dan maklumat hubungan.
 
   Panduan ringkas:
   - Tukar teks di antara tanda petik "..." sahaja. Jangan padam tanda petik atau koma.
@@ -16,11 +16,11 @@ const MYFUTURE = {
       nama: "Mil Syafiqah Binti D.H Mil Sharif",
       institusi: "Universiti Malaysia Terengganu",
       program: "Ijazah Sarjana Muda Kaunseling Dengan Kepujian",
-      noHp: "",
+      noHp: "60178022300",
       gambar: "images/ahli1.jpg"
     },
     {
-      nama: "[Nama Kaunselor Pelatih 2]",
+      nama: "Nur Juwairiya Binti Abd Razak",
       institusi: "Universiti Malaysia Terengganu",
       program: "Ijazah Sarjana Muda Kaunseling Dengan Kepujian",
       noHp: "60163018647",
@@ -30,41 +30,31 @@ const MYFUTURE = {
       nama: "Nuur Irsalina Aisya Binti Marhaddi",
       institusi: "Universiti Malaysia Terengganu",
       program: "Ijazah Sarjana Muda Kaunseling Dengan Kepujian",
-      noHp: "",
+      noHp: "601140242080",
       gambar: "images/ahli3.jpg"
     },
     {
-      nama: "[Nama Kaunselor Pelatih 4]",
+      nama: "Nur Adibah Binti Azizi",
       institusi: "Universiti Malaysia Terengganu",
       program: "Ijazah Sarjana Muda Kaunseling Dengan Kepujian",
-      noHp: "",
+      noHp: "601121958917",
       gambar: "images/ahli4.jpg"
     },
     {
-      nama: "[Nama Kaunselor Pelatih 5]",
+      nama: "Alya Natasya Binti Azahar",
       institusi: "Universiti Malaysia Terengganu",
       program: "Ijazah Sarjana Muda Kaunseling Dengan Kepujian",
-      noHp: "",
-      gambar: ""
+      noHp: "60146333756",
+      gambar: "images/ahli5.jpg"
     }
   ],
 
   // Saluran rasmi. Jangan masukkan nombor atau pautan yang tidak sah.
   hubungi: {
-    emel: "",            // contoh: "nama@institusi.edu.my"
-    telefon: "",         // contoh: "09-123 4567"
-    whatsapp: "",        // nombor dengan kod negara tanpa + atau -, contoh: "60123456789"
-    lokasi: "",          // contoh: "Bilik Kaunseling, Aras 2, ..."
-    waktu: "",           // contoh: "Isnin - Khamis, 9 pagi - 4 petang"
-    borangPertanyaan: "", // pautan penuh, contoh: "https://forms.gle/..."
-    borangMaklumBalas: "" // pautan penuh borang maklum balas
-  },
-
-  // Pautan penuh bermula dengan https://
-  sosial: {
-    Instagram: "",
-    Facebook: "",
-    TikTok: "",
-    YouTube: ""
+    emel: "eykash23@gmail.com",
+    telefon: "60163018647",
+    whatsapp: "60163018647",
+    lokasi: "Universiti Malaysia Terengganu",
+    waktu: "Ahad-Khamis = 8.00 A.M - 5.00 P.M · Jumaat - Sabtu = Cuti"
   }
 };
