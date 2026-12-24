@@ -32,8 +32,8 @@ const MYFUTURE = {
       nama: "[Nama Kaunselor Pelatih 3]",
       institusi: "[Nama Institusi Pengajian]",
       program: "[Nama Program Pengajian]",
-      pengenalan: "Sedia mendengar dan membimbing pelajar Tingkatan 4 dan 5 meneroka minat, potensi diri serta pilihan kerjaya.",
-      peranan: "Membantu menyampaikan maklumat penerokaan kerjaya dan perkhidmatan MYFUTURE kepada pelajar.",
+      pengenalan: "[Pengenalan ringkas: minat, kekuatan atau harapan anda sebagai kaunselor pelatih.]",
+      peranan: "[Peranan dalam projek MYFUTURE]",
       gambar: "images/ahli3.jpg"
     },
     {
