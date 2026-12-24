@@ -1,6 +1,6 @@
 /*
   MAKLUMAT MYFUTURE — ubah fail ini sahaja untuk mengemas kini nama, gambar,
-  poster, galeri, maklumat hubungan dan media sosial.
+  maklumat hubungan dan media sosial.
 
   Panduan ringkas:
   - Tukar teks di antara tanda petik "..." sahaja. Jangan padam tanda petik atau koma.
@@ -14,55 +14,39 @@ const MYFUTURE = {
   kaunselor: [
     {
       nama: "Mil Syafiqah Binti D.H Mil Sharif",
-      institusi: "[Nama Institusi Pengajian]",
-      program: "[Nama Program Pengajian]",
-      pengenalan: "[Pengenalan ringkas: minat, kekuatan atau harapan anda sebagai kaunselor pelatih.]",
-      peranan: "[Peranan dalam projek MYFUTURE]",
+      institusi: "Universiti Malaysia Terengganu",
+      program: "Ijazah Sarjana Muda Kaunseling Dengan Kepujian",
+      noHp: "",
       gambar: "images/ahli1.jpg"
     },
     {
       nama: "[Nama Kaunselor Pelatih 2]",
-      institusi: "[Nama Institusi Pengajian]",
-      program: "[Nama Program Pengajian]",
-      pengenalan: "[Pengenalan ringkas: minat, kekuatan atau harapan anda sebagai kaunselor pelatih.]",
-      peranan: "[Peranan dalam projek MYFUTURE]",
+      institusi: "Universiti Malaysia Terengganu",
+      program: "Ijazah Sarjana Muda Kaunseling Dengan Kepujian",
+      noHp: "60163018647",
       gambar: "images/ahli2.jpg"
     },
     {
-      nama: "[Nama Kaunselor Pelatih 3]",
-      institusi: "[Nama Institusi Pengajian]",
-      program: "[Nama Program Pengajian]",
-      pengenalan: "[Pengenalan ringkas: minat, kekuatan atau harapan anda sebagai kaunselor pelatih.]",
-      peranan: "[Peranan dalam projek MYFUTURE]",
+      nama: "Nuur Irsalina Aisya Binti Marhaddi",
+      institusi: "Universiti Malaysia Terengganu",
+      program: "Ijazah Sarjana Muda Kaunseling Dengan Kepujian",
+      noHp: "",
       gambar: "images/ahli3.jpg"
     },
     {
       nama: "[Nama Kaunselor Pelatih 4]",
-      institusi: "[Nama Institusi Pengajian]",
-      program: "[Nama Program Pengajian]",
-      pengenalan: "[Pengenalan ringkas: minat, kekuatan atau harapan anda sebagai kaunselor pelatih.]",
-      peranan: "[Peranan dalam projek MYFUTURE]",
+      institusi: "Universiti Malaysia Terengganu",
+      program: "Ijazah Sarjana Muda Kaunseling Dengan Kepujian",
+      noHp: "",
       gambar: "images/ahli4.jpg"
     },
     {
       nama: "[Nama Kaunselor Pelatih 5]",
-      institusi: "[Nama Institusi Pengajian]",
-      program: "[Nama Program Pengajian]",
-      pengenalan: "[Pengenalan ringkas: minat, kekuatan atau harapan anda sebagai kaunselor pelatih.]",
-      peranan: "[Peranan dalam projek MYFUTURE]",
+      institusi: "Universiti Malaysia Terengganu",
+      program: "Ijazah Sarjana Muda Kaunseling Dengan Kepujian",
+      noHp: "",
       gambar: ""
     }
-  ],
-
-  // Poster utama. Gantikan dengan poster sebenar program (nisbah 4:5 paling sesuai).
-  poster: "images/poster-utama.png",
-
-  // Galeri. Tambah atau buang baris mengikut keperluan. gambar: "" memaparkan ruang kosong.
-  galeri: [
-    { gambar: "images/poster-utama.png", tajuk: "Poster utama MYFUTURE", huraian: "Poster kempen: Kenali Diri, Terokai Kerjaya, Cipta Masa Depan." },
-    { gambar: "images/poster-mesej.png", tajuk: "Poster mesej sokongan", huraian: "Poster mesej: setiap individu mempunyai potensi dan laluan kejayaan yang berbeza." },
-    { gambar: "images/poster-langkah.png", tajuk: "Poster lima langkah", huraian: "Poster lima langkah mendapatkan perkhidmatan MYFUTURE." },
-    { gambar: "", tajuk: "Gambar aktiviti program", huraian: "" }
   ],
 
   // Saluran rasmi. Jangan masukkan nombor atau pautan yang tidak sah.
