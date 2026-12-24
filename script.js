@@ -173,17 +173,16 @@ function renderTeam(members) {
 }
 
 function renderHero(hero) {
-  const art = document.getElementById('heroArt');
+  const media = document.getElementById('heroMedia');
   const img = document.getElementById('heroImage');
-  if (!art || !img) return;
-  img.addEventListener('error', () => art.classList.remove('has-photo'), { once: true });
+  if (!media || !img) return;
   if (!hero || !hero.gambar) {
-    art.classList.remove('has-photo');
+    img.hidden = true;
     return;
   }
+  img.hidden = false;
   img.src = hero.gambar;
   img.alt = hero.alt || '';
-  art.classList.add('has-photo');
 }
 
 function renderContact(contact) {
