@@ -58,7 +58,7 @@ const MYFUTURE = {
 
   // Saluran rasmi. Jangan masukkan nombor atau pautan yang tidak sah.
   hubungi: {
-    emel: "MYFUTURE@gmail.com",
+    emel: "myfuture.umt@gmail.com",
     telefon: "60163018647",
     whatsapp: "60163018647",
     lokasi: "Universiti Malaysia Terengganu",
