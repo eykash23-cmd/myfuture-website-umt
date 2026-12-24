@@ -25,7 +25,6 @@
     <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="mainNav">☰</button>
     <nav id="mainNav" aria-label="Menu utama">
       <a href="#tentang">Tentang</a>
-      <a href="#promosi">Promosi</a>
       <a href="#minat">Minat &amp; Kerjaya</a>
       <a href="#kaunseling">E-Kaunseling</a>
       <a href="#kaunselor">Kaunselor Pelatih</a>
@@ -46,13 +45,10 @@
         <div class="hero-actions"><a class="button primary" href="#minat">Mula Sekarang <span aria-hidden="true">→</span></a><a class="button soft" href="#tentang">Kenali MYFUTURE</a></div>
         <div class="hero-note"><span class="spark" aria-hidden="true">✦</span> Masa depan bermula dengan mengenali diri sendiri.</div>
       </div>
-      <div class="hero-art" role="img" aria-label="Ilustrasi dua orang pelajar merancang masa depan">
-        <div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
-        <div class="floating f1">💡</div><div class="floating f2">✈️</div><div class="floating f3">📚</div>
-        <div class="student student-boy"><div class="hair"></div><div class="face"><span>◡</span></div><div class="body boy-body"><i></i></div><div class="bag"></div></div>
-        <div class="student student-girl"><div class="hijab"></div><div class="face"><span>◡</span></div><div class="body girl-body"></div></div>
-        <div class="art-caption">“Your future starts today!”</div>
-      </div>
+      <figure class="hero-media" id="heroMedia">
+        <img id="heroImage" src="images/hero-utama.png" width="1152" height="864" alt="Dua orang pelajar merancang masa depan bersama MYFUTURE" />
+        <figcaption class="art-caption">“Your future starts today!”</figcaption>
+      </figure>
     </section>
 
     <section class="intro section" id="tentang">
@@ -104,43 +100,6 @@
           </ul>
         </article>
       </div>
-    </section>
-
-    <section class="promo section" id="promosi">
-      <div class="promo-poster">
-        <img id="mainPoster" src="images/poster-utama.png" width="1080" height="1350" alt="Poster digital MYFUTURE: Kenali Diri, Terokai Kerjaya, Cipta Masa Depan. Kenali potensi anda hari ini." />
-      </div>
-      <div class="promo-copy">
-        <span class="eyebrow">Bahan promosi · Kempen MYFUTURE</span>
-        <h2>Kenali Potensi Anda <em>Hari Ini!</em></h2>
-        <p class="promo-tagline">Kenali Diri · Terokai Kerjaya · Cipta Masa Depan</p>
-        <p>Kempen MYFUTURE mengajak pelajar mengambil langkah kecil yang bermakna: cuba aktiviti minat, lihat contoh bidang kerjaya, semak laluan pendidikan dan ketahui di mana boleh mendapatkan bimbingan.</p>
-        <div class="promo-actions">
-          <a class="button primary" href="#kaunseling">Teroka Perkhidmatan <span aria-hidden="true">→</span></a>
-          <a class="button outline" id="downloadPoster" href="images/poster-utama.png" download="Poster-MYFUTURE">Muat turun poster</a>
-          <button class="button outline share-button" type="button">Kongsi pautan website</button>
-        </div>
-        <p class="share-status" role="status"></p>
-        <div class="promo-extra">
-          <figure class="qr">
-            <img src="images/qr-myfuture.svg" width="132" height="132" alt="Kod QR ke website MYFUTURE" />
-            <figcaption>Imbas untuk buka MYFUTURE</figcaption>
-          </figure>
-          <div>
-            <h3>Ikuti kami di media sosial</h3>
-            <ul class="social-links" id="socialLinks"></ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="gallery section" id="galeri">
-      <div class="section-heading"><span class="eyebrow">Galeri program</span><h2>Poster dan <em>Gambar Program</em></h2><p>Tekan mana-mana poster untuk melihatnya dengan lebih besar.</p></div>
-      <ul class="gallery-grid" id="galleryGrid"></ul>
-      <dialog class="lightbox" id="lightbox" aria-labelledby="lightboxTitle">
-        <div class="lightbox-top"><h3 id="lightboxTitle"></h3><form method="dialog"><button class="button outline">Tutup</button></form></div>
-        <img id="lightboxImage" src="images/poster-utama.png" alt="" />
-      </dialog>
     </section>
 
     <section class="message section" id="mesej">
@@ -315,8 +274,6 @@
           <h3>Strategi promosi</h3>
           <dl class="rationale-list">
             <div><dt>Hebahan media sosial</dt><dd>Kandungan ringkas tentang minat, kerjaya dan cara mendapatkan bantuan.</dd></div>
-            <div><dt>Perkongsian poster digital</dt><dd><a href="#galeri">Poster program</a> boleh dimuat turun dan dikongsi dalam kumpulan kelas atau kelab.</dd></div>
-            <div><dt>Pautan website dan kod QR</dt><dd><a href="#promosi">Kod QR</a> pada poster memudahkan pelajar membuka MYFUTURE melalui telefon.</dd></div>
             <div><dt>Kerjasama institusi pendidikan</dt><dd>Bekerjasama dengan sekolah, unit kaunseling dan persatuan pelajar setelah mendapat kebenaran.</dd></div>
             <div><dt>Aktiviti kesedaran kerjaya</dt><dd>Reruai maklumat, bengkel penerokaan minat dan perkongsian laluan pendidikan.</dd></div>
           </dl>
@@ -364,7 +321,6 @@
     <section class="contact section" id="hubungi">
       <div class="section-heading"><span class="eyebrow">Maklumat perhubungan</span><h2>Hubungi <em>MYFUTURE</em></h2><p>Untuk pertanyaan, maklumat perkhidmatan atau maklum balas. Jangan hantar maklumat sensitif melalui saluran awam.</p></div>
       <ul class="contact-grid" id="contactGrid"></ul>
-      <div class="contact-actions" id="contactActions"></div>
     </section>
 
     <section class="references section" id="rujukan">

@@ -161,44 +161,28 @@ function renderTeam(members) {
     const details = el('dl', {},
       el('dt', { textContent: 'Institusi pengajian' }), el('dd', { textContent: person.institusi }),
       el('dt', { textContent: 'Program pengajian' }), el('dd', { textContent: person.program }),
-      el('dt', { textContent: 'Peranan dalam MYFUTURE' }), el('dd', { textContent: person.peranan }));
-    grid.append(el('li', { className: 'team-card' },
+      el('dt', { textContent: 'No HP' }), el('dd', { textContent: person.noHp || PENDING }));
+    const card = el('li', { className: 'team-card' },
       photo,
       el('h3', { textContent: person.nama }),
-      el('p', { className: 'team-role', textContent: 'Kaunselor Pelatih' }),
-      el('p', { className: 'team-bio', textContent: person.pengenalan }),
-      details));
+      el('p', { className: 'team-role', textContent: 'Kaunselor Pelatih' }));
+    if (person.pengenalan) card.append(el('p', { className: 'team-bio', textContent: person.pengenalan }));
+    card.append(details);
+    grid.append(card);
   });
 }
 
-function renderGallery(items) {
-  const grid = document.getElementById('galleryGrid');
-  const dialog = document.getElementById('lightbox');
-  const full = document.getElementById('lightboxImage');
-  items.forEach(item => {
-    if (!item.gambar) {
-      grid.append(el('li', { className: 'gallery-empty' }, el('strong', { textContent: item.tajuk }), el('span', { textContent: 'Ruang untuk gambar sebenar program' })));
-      return;
-    }
-    const button = el('button', { type: 'button' },
-      el('img', { src: item.gambar, alt: item.huraian || item.tajuk, loading: 'lazy' }),
-      el('span', { textContent: item.tajuk }));
-    button.addEventListener('click', () => {
-      full.src = item.gambar;
-      full.alt = item.huraian || item.tajuk;
-      document.getElementById('lightboxTitle').textContent = item.tajuk;
-      dialog.showModal();
-    });
-    grid.append(el('li', {}, button));
-  });
-  dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
-}
-
-function renderSocial(social) {
-  const list = document.getElementById('socialLinks');
-  Object.entries(social).forEach(([name, url]) => {
-    list.append(el('li', {}, isWebLink(url) ? externalLink(url, name) : el('span', { textContent: `${name}: akan dikemas kini` })));
-  });
+function renderHero(hero) {
+  const media = document.getElementById('heroMedia');
+  const img = document.getElementById('heroImage');
+  if (!media || !img) return;
+  if (!hero || !hero.gambar) {
+    img.hidden = true;
+    return;
+  }
+  img.hidden = false;
+  img.src = hero.gambar;
+  img.alt = hero.alt || '';
 }
 
 function renderContact(contact) {
@@ -210,7 +194,7 @@ function renderContact(contact) {
     ['Telefon', contact.telefon, phoneDigits && `tel:${phoneDigits}`],
     ['WhatsApp', contact.whatsapp, waDigits && `https://wa.me/${waDigits}`],
     ['Lokasi', contact.lokasi],
-    ['Waktu dihubungi', contact.waktu]
+    ['Waktu Operasi', contact.waktu]
   ];
   rows.forEach(([label, value, href]) => {
     let content;
@@ -219,23 +203,10 @@ function renderContact(contact) {
     else content = el('span', { textContent: value });
     grid.append(el('li', {}, el('strong', { textContent: label }), content));
   });
-
-  const actions = document.getElementById('contactActions');
-  if (isWebLink(contact.borangPertanyaan)) actions.append(externalLink(contact.borangPertanyaan, 'Hantar pertanyaan sesi ↗', 'button primary'));
-  if (isWebLink(contact.borangMaklumBalas)) {
-    actions.append(externalLink(contact.borangMaklumBalas, 'Beri maklum balas ↗', 'button outline'));
-    Object.assign(document.getElementById('feedbackAction'), { href: contact.borangMaklumBalas, target: '_blank', rel: 'noopener' });
-  }
-  if (!actions.children.length) actions.append(el('p', { className: 'pending', textContent: 'Borang pertanyaan dan maklum balas rasmi akan dipaparkan di sini apabila tersedia.' }));
 }
 
 if (typeof MYFUTURE !== 'undefined') {
-  if (MYFUTURE.poster) {
-    document.getElementById('mainPoster').src = MYFUTURE.poster;
-    document.getElementById('downloadPoster').href = MYFUTURE.poster;
-  }
+  renderHero(MYFUTURE.hero);
   renderTeam(MYFUTURE.kaunselor);
-  renderGallery(MYFUTURE.galeri);
-  renderSocial(MYFUTURE.sosial);
   renderContact(MYFUTURE.hubungi);
 }

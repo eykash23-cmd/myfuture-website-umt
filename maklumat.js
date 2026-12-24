@@ -1,6 +1,6 @@
 /*
-  MAKLUMAT MYFUTURE — ubah fail ini sahaja untuk mengemas kini nama, gambar,
-  poster, galeri, maklumat hubungan dan media sosial.
+  MAKLUMAT MYFUTURE — ubah fail ini sahaja untuk mengemas kini gambar utama,
+  nama, gambar dan maklumat hubungan.
 
   Panduan ringkas:
   - Tukar teks di antara tanda petik "..." sahaja. Jangan padam tanda petik atau koma.
@@ -9,78 +9,59 @@
 */
 
 const MYFUTURE = {
+  // Gambar utama bahagian "Selamat Datang ke MYFUTURE".
+  // Gunakan gambar landskap (contoh 1200 x 900 piksel). Biarkan "" untuk guna ilustrasi asal.
+  hero: {
+    gambar: "images/hero-utama.png",
+    alt: "Dua orang pelajar merancang masa depan bersama MYFUTURE"
+  },
+
   // Lima orang kaunselor pelatih.
   // gambar: gunakan gambar segi empat sama (contoh 600 x 600 piksel) untuk hasil terbaik.
   kaunselor: [
     {
       nama: "Mil Syafiqah Binti D.H Mil Sharif",
-      institusi: "[Nama Institusi Pengajian]",
-      program: "[Nama Program Pengajian]",
-      pengenalan: "[Pengenalan ringkas: minat, kekuatan atau harapan anda sebagai kaunselor pelatih.]",
-      peranan: "[Peranan dalam projek MYFUTURE]",
+      institusi: "Universiti Malaysia Terengganu",
+      program: "Ijazah Sarjana Muda Kaunseling Dengan Kepujian",
+      noHp: "60178022300",
       gambar: "images/ahli1.jpg"
     },
     {
-      nama: "[Nama Kaunselor Pelatih 2]",
-      institusi: "[Nama Institusi Pengajian]",
-      program: "[Nama Program Pengajian]",
-      pengenalan: "[Pengenalan ringkas: minat, kekuatan atau harapan anda sebagai kaunselor pelatih.]",
-      peranan: "[Peranan dalam projek MYFUTURE]",
+      nama: "Nur Juwairiya Binti Abd Razak",
+      institusi: "Universiti Malaysia Terengganu",
+      program: "Ijazah Sarjana Muda Kaunseling Dengan Kepujian",
+      noHp: "60163018647",
       gambar: "images/ahli2.jpg"
     },
     {
-      nama: "[Nama Kaunselor Pelatih 3]",
-      institusi: "[Nama Institusi Pengajian]",
-      program: "[Nama Program Pengajian]",
-      pengenalan: "[Pengenalan ringkas: minat, kekuatan atau harapan anda sebagai kaunselor pelatih.]",
-      peranan: "[Peranan dalam projek MYFUTURE]",
+      nama: "Nuur Irsalina Aisya Binti Marhaddi",
+      institusi: "Universiti Malaysia Terengganu",
+      program: "Ijazah Sarjana Muda Kaunseling Dengan Kepujian",
+      noHp: "601140242080",
       gambar: "images/ahli3.jpg"
     },
     {
-      nama: "[Nama Kaunselor Pelatih 4]",
-      institusi: "[Nama Institusi Pengajian]",
-      program: "[Nama Program Pengajian]",
-      pengenalan: "[Pengenalan ringkas: minat, kekuatan atau harapan anda sebagai kaunselor pelatih.]",
-      peranan: "[Peranan dalam projek MYFUTURE]",
+      nama: "Nur Adibah Binti Azizi",
+      institusi: "Universiti Malaysia Terengganu",
+      program: "Ijazah Sarjana Muda Kaunseling Dengan Kepujian",
+      noHp: "601121958917",
       gambar: "images/ahli4.jpg"
     },
     {
-      nama: "[Nama Kaunselor Pelatih 5]",
-      institusi: "[Nama Institusi Pengajian]",
-      program: "[Nama Program Pengajian]",
-      pengenalan: "[Pengenalan ringkas: minat, kekuatan atau harapan anda sebagai kaunselor pelatih.]",
-      peranan: "[Peranan dalam projek MYFUTURE]",
-      gambar: ""
+      nama: "Alya Natasya Binti Azahar",
+      institusi: "Universiti Malaysia Terengganu",
+      program: "Ijazah Sarjana Muda Kaunseling Dengan Kepujian",
+      noHp: "60146333756",
+      gambar: "images/ahli5.jpg"
     }
-  ],
-
-  // Poster utama. Gantikan dengan poster sebenar program (nisbah 4:5 paling sesuai).
-  poster: "images/poster-utama.png",
-
-  // Galeri. Tambah atau buang baris mengikut keperluan. gambar: "" memaparkan ruang kosong.
-  galeri: [
-    { gambar: "images/poster-utama.png", tajuk: "Poster utama MYFUTURE", huraian: "Poster kempen: Kenali Diri, Terokai Kerjaya, Cipta Masa Depan." },
-    { gambar: "images/poster-mesej.png", tajuk: "Poster mesej sokongan", huraian: "Poster mesej: setiap individu mempunyai potensi dan laluan kejayaan yang berbeza." },
-    { gambar: "images/poster-langkah.png", tajuk: "Poster lima langkah", huraian: "Poster lima langkah mendapatkan perkhidmatan MYFUTURE." },
-    { gambar: "", tajuk: "Gambar aktiviti program", huraian: "" }
   ],
 
   // Saluran rasmi. Jangan masukkan nombor atau pautan yang tidak sah.
   hubungi: {
-    emel: "",            // contoh: "nama@institusi.edu.my"
-    telefon: "",         // contoh: "09-123 4567"
-    whatsapp: "",        // nombor dengan kod negara tanpa + atau -, contoh: "60123456789"
-    lokasi: "",          // contoh: "Bilik Kaunseling, Aras 2, ..."
-    waktu: "",           // contoh: "Isnin - Khamis, 9 pagi - 4 petang"
-    borangPertanyaan: "", // pautan penuh, contoh: "https://forms.gle/..."
-    borangMaklumBalas: "" // pautan penuh borang maklum balas
-  },
-
-  // Pautan penuh bermula dengan https://
-  sosial: {
-    Instagram: "",
-    Facebook: "",
-    TikTok: "",
-    YouTube: ""
+    emel: "MYFUTURE@gmail.com",
+    telefon: "60163018647",
+    whatsapp: "60163018647",
+    lokasi: "Universiti Malaysia Terengganu",
+    waktu: "Ahad-Khamis: 8.00 pagi hingga 5.00 petang · Jumaat-Sabtu: Cuti"
   }
 };
